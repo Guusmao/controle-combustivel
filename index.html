@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Combustível</title>
+
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        <i class="fas fa-gas-pump"></i>
+        Controle de Combustível
+    </h1>
+
+    <label>
+        <i class="fas fa-road icon"></i>
+        Quilometragem do dia (km)
+    </label>
+    <input
+        type="number"
+        id="quilometragem"
+        step="0.01"
+        placeholder="Ex: 150">
+
+    <label>
+        <i class="fas fa-gas-pump icon"></i>
+        Valor da gasolina (R$/L)
+    </label>
+    <input
+        type="number"
+        id="gasolina"
+        step="0.01"
+        placeholder="Ex: 5.89">
+
+    <label>
+        <i class="fas fa-car icon"></i>
+        Consumo do veículo (km/L)
+    </label>
+    <input
+        type="number"
+        id="consumo"
+        step="0.01"
+        placeholder="Ex: 12">
+
+    <label>
+        <i class="fas fa-money-bill-wave icon"></i>
+        Faturamento do dia (R$)
+    </label>
+    <input
+        type="number"
+        id="faturamento"
+        step="0.01"
+        placeholder="Ex: 250">
+
+    <button onclick="calcularGasto()">
+        <i class="fas fa-calculator"></i>
+        Calcular Resultado
+    </button>
+
+    <div id="resultado"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
